@@ -19,6 +19,7 @@
   <!-- Custom Styles -->
   <link rel="stylesheet" href="../css/main.css" />
   <link rel="stylesheet" href="../css/pages.css" />
+  <link rel="stylesheet" href="../css/brand.css" />
 
   <style>
     .consulting-hero-badge {
@@ -299,12 +300,12 @@
       <div class="training-banner reveal">
         <div class="row align-items-center gy-4">
           <div class="col-lg-5">
-            <div class="section-label">Also Available</div>
+            <div class="section-label">Training &amp; Speaking</div>
             <h2 class="mb-3">AI Training &amp; Workshops</h2>
             <p class="text-secondary mb-4">
-              After 15 years of teaching — IIT students, corporate teams, and online cohorts — I know how to make complex AI actually stick. Training isn't my primary focus anymore, but if your team needs structured AI upskilling from a practitioner who <em>also</em> consults, I'm available.
+              After 15 years of teaching — IIT students, corporate teams, and online cohorts — I know how to make complex AI actually stick. Alongside advisory work, I run corporate AI training, college bootcamps, online weekend batches and 1:1 mentorship — taught by a practitioner who builds and ships AI agents.
             </p>
-            <a href="https://www.linkedin.com/in/geetakakrani/" target="_blank" rel="noopener" class="btn btn-secondary">Message on LinkedIn &rarr;</a>
+            <a href="work-with-me.html" class="btn btn-secondary">See all training options &rarr;</a>
           </div>
           <div class="col-lg-6 offset-lg-1">
             <div class="row g-3">
@@ -329,7 +330,7 @@
               <div class="col-sm-6">
                 <div class="training-card">
                   <h5>&#x1F4DA; 1-on-1 Mentoring</h5>
-                  <p>For individuals transitioning into AI or engineers going deeper. Limited slots — reach out on LinkedIn.</p>
+                  <p>For individuals transitioning into AI or engineers going deeper. Limited slots — <a href="work-with-me.html?service=mentorship#inquiry" style="color:var(--primary-teal);">book a 1:1</a>.</p>
                 </div>
               </div>
             </div>
@@ -351,36 +352,40 @@
               <p class="text-secondary">Fill in the details below and I'll respond within 24 hours. Or message me directly on LinkedIn.</p>
             </div>
 
-            <form id="consultingForm" onsubmit="handleFormSubmit(event)">
+            <form id="consultingForm" data-inquiry data-success="cf-success">
+              <div class="hp-field" aria-hidden="true"><input type="text" name="_honey" tabindex="-1" autocomplete="off" /></div>
               <div class="row g-0">
                 <div class="col-md-6 pe-md-2">
                   <label for="cf-name">Your Name</label>
-                  <input type="text" id="cf-name" placeholder="e.g. Rahul Sharma" required />
+                  <input type="text" id="cf-name" name="name" placeholder="e.g. Rahul Sharma" required />
                 </div>
                 <div class="col-md-6 ps-md-2">
-                  <label for="cf-email">Email / LinkedIn URL</label>
-                  <input type="text" id="cf-email" placeholder="your@email.com or linkedin.com/in/..." required />
+                  <label for="cf-email">Email</label>
+                  <input type="email" id="cf-email" name="email" placeholder="you@company.com" required />
                 </div>
               </div>
               <label for="cf-company">Company / College</label>
-              <input type="text" id="cf-company" placeholder="e.g. TechStartup Pvt Ltd, IIT Bengaluru" />
+              <input type="text" id="cf-company" name="organisation" placeholder="e.g. TechStartup Pvt Ltd, RV College of Engineering" />
               <label for="cf-service">What do you need?</label>
-              <select id="cf-service" required>
+              <select id="cf-service" name="service" required>
                 <option value="" disabled selected>Select a service...</option>
                 <option value="fractional">Fractional AI Advisor (Retainer)</option>
                 <option value="audit">AI Audit (One-time Review)</option>
                 <option value="strategy">AI Strategy Workshop</option>
                 <option value="poc">Hands-on POC Build</option>
-                <option value="training">Corporate AI Training</option>
-                <option value="talk">Conference Talk / Keynote</option>
+                <option value="corporate">Corporate AI Training</option>
+                <option value="keynote">Conference Talk / Keynote</option>
+                <option value="college">College Bootcamp / Workshop</option>
+                <option value="weekend">Online Weekend Batch</option>
+                <option value="mentorship">1:1 Mentorship</option>
                 <option value="other">Other / Not Sure Yet</option>
               </select>
               <label for="cf-message">Tell me about your challenge</label>
-              <textarea id="cf-message" placeholder="What problem are you solving? What have you tried? Any timeline or budget in mind?" required></textarea>
+              <textarea id="cf-message" name="message" placeholder="What problem are you solving? What have you tried? Any timeline or budget in mind?" required></textarea>
               <button type="submit" class="btn btn-primary btn-lg w-100" id="cf-submit">Send Message &rarr;</button>
             </form>
 
-            <div id="cf-success" style="display:none;" class="text-center mt-4">
+            <div id="cf-success" class="inq-status text-center mt-4">
               <div style="font-size:2.5rem; margin-bottom:12px;">&#x2705;</div>
               <h4>Got it! I'll reply within 24 hours.</h4>
               <p class="text-secondary">Meanwhile, connect on <a href="https://www.linkedin.com/in/geetakakrani/" target="_blank" rel="noopener" style="color:var(--primary-teal);">LinkedIn</a> for faster response.</p>
@@ -392,7 +397,7 @@
                 <a href="https://www.linkedin.com/in/geetakakrani/" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">
                   <i class="bi bi-linkedin"></i> LinkedIn
                 </a>
-                <a href="mailto:geetakakrani@gmail.com" class="btn btn-secondary btn-sm">
+                <a href="mailto:kakranig@gmail.com" class="btn btn-secondary btn-sm">
                   <i class="bi bi-envelope"></i> Email
                 </a>
               </div>
@@ -408,18 +413,7 @@
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
   <script src="../js/components.js"></script>
   <script src="../js/main.js"></script>
-  <script>
-    function handleFormSubmit(e) {
-      e.preventDefault();
-      const btn = document.getElementById('cf-submit');
-      btn.textContent = 'Sending...';
-      btn.disabled = true;
-      setTimeout(() => {
-        document.getElementById('consultingForm').style.display = 'none';
-        document.getElementById('cf-success').style.display = 'block';
-      }, 1200);
-    }
-  </script>
+  <script src="../js/inquiry.js"></script>
 
 </body>
 </html>

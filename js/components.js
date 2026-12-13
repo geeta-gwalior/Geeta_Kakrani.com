@@ -8,19 +8,19 @@ const NAV_HTML = `
   <div class="nav-inner">
     <a href="../index.html" class="nav-logo" aria-label="Geeta Kakrani Home">
       <span class="nav-logo-name">Geeta Kakrani</span>
-      <span class="nav-logo-title">AI Consultant · GDE</span>
+      <span class="nav-logo-title">Speaker · Trainer · GDE AI/ML</span>
     </a>
     <div class="nav-links">
       <a href="../index.html">Home</a>
+      <a href="../pages/work-with-me.html">Work With Me</a>
+      <a href="../pages/talks.html">Speaking</a>
       <a href="../pages/about.html">About</a>
       <a href="../pages/projects.html">Projects</a>
-      <a href="../pages/talks.html">Talks</a>
-      <a href="../pages/consulting.html">Consulting</a>
       <a href="../pages/blog.html">Blog</a>
       <a href="../pages/media.html">Media</a>
     </div>
     <div class="nav-cta">
-      <a href="../pages/consulting.html#contact" class="btn btn-primary btn-sm">Hire Me</a>
+      <a href="../pages/work-with-me.html#inquiry" class="btn btn-primary btn-sm">Book Me</a>
     </div>
     <button class="nav-hamburger" id="navHamburger" aria-label="Toggle menu" aria-expanded="false">
       <span></span><span></span><span></span>
@@ -29,13 +29,14 @@ const NAV_HTML = `
 </nav>
 <nav class="nav-mobile" id="mobileNav">
   <a href="../index.html">Home</a>
+  <a href="../pages/work-with-me.html">Work With Me</a>
+  <a href="../pages/talks.html">Speaking</a>
   <a href="../pages/about.html">About</a>
   <a href="../pages/projects.html">Projects</a>
-  <a href="../pages/talks.html">Talks</a>
-  <a href="../pages/consulting.html">Consulting</a>
+  <a href="../pages/consulting.html">AI Advisory</a>
   <a href="../pages/blog.html">Blog</a>
   <a href="../pages/media.html">Media</a>
-  <a href="../pages/consulting.html#contact" style="color:var(--primary-teal);font-weight:600;">Hire Me →</a>
+  <a href="../pages/work-with-me.html#inquiry" style="color:var(--primary-teal);font-weight:600;">Book Me →</a>
 </nav>
 `;
 
@@ -46,35 +47,40 @@ const FOOTER_HTML = `
       <div class="footer-brand">
         <div>
           <div class="footer-logo-name">Geeta Kakrani</div>
-          <div class="footer-logo-title">AI Consultant · GDE · Speaker</div>
+          <div class="footer-logo-title">AI Keynote Speaker · Corporate AI Trainer · GDE AI/ML</div>
         </div>
-        <p>Google Developer Expert in AI/ML. Available for AI Consulting, Fractional AI Advisory, and AI Audits in Bengaluru.</p>
+        <p>Google Developer Expert in AI/ML, based in Bengaluru. Available for keynotes, corporate training, college bootcamps, weekend batches and 1:1 mentorship — in India and internationally.</p>
+        <p style="margin-top:10px;"><a href="mailto:kakranig@gmail.com" style="color:var(--primary-teal);">kakranig@gmail.com</a></p>
         <div class="footer-social">
           <a href="https://www.linkedin.com/in/geetakakrani/" target="_blank" rel="noopener" title="LinkedIn"><i class="bi bi-linkedin"></i></a>
+          <a href="https://www.youtube.com/@geetakakrani" target="_blank" rel="noopener" title="YouTube"><i class="bi bi-youtube"></i></a>
           <a href="https://github.com/geeta-gwalior" target="_blank" rel="noopener" title="GitHub"><i class="bi bi-github"></i></a>
           <a href="https://medium.com/@Geetakakrani" target="_blank" rel="noopener" title="Medium"><i class="bi bi-medium"></i></a>
-          <a href="https://twitter.com/geeta_kakrani" target="_blank" rel="noopener" title="Twitter"><i class="bi bi-twitter-x"></i></a>
-          <a href="https://www.youtube.com/@geetakakrani" target="_blank" rel="noopener" title="YouTube"><i class="bi bi-youtube"></i></a>
+          <a href="https://www.instagram.com/geeta.kakrani/" target="_blank" rel="noopener" title="Instagram"><i class="bi bi-instagram"></i></a>
         </div>
       </div>
       <div class="footer-col">
-        <h4>Resources</h4>
-        <a href="../pages/projects.html">Projects &amp; Labs</a>
-        <a href="../pages/tutorials.html">Tutorials &amp; Codelabs</a>
-        <a href="../pages/blog.html">Blog Articles</a>
-        <a href="../pages/media.html">Media &amp; Videos</a>
+        <h4>Work With Me</h4>
+        <a href="../pages/work-with-me.html#keynote">Keynotes &amp; Talks</a>
+        <a href="../pages/work-with-me.html#corporate">Corporate Training</a>
+        <a href="../pages/work-with-me.html#college">College Bootcamps</a>
+        <a href="../pages/work-with-me.html#weekend">Weekend Batches</a>
+        <a href="../pages/work-with-me.html#mentorship">1:1 Mentorship</a>
+        <a href="../pages/consulting.html">AI Advisory</a>
       </div>
       <div class="footer-col">
-        <h4>Platform</h4>
+        <h4>Learn</h4>
+        <a href="https://www.youtube.com/@geetakakrani" target="_blank" rel="noopener">YouTube Tutorials</a>
+        <a href="../pages/tutorials.html">Tutorials &amp; Codelabs</a>
+        <a href="../pages/blog.html">Blog Articles</a>
+        <a href="../pages/projects.html">Projects</a>
+        <a href="../pages/talks.html">Past Talks</a>
         <a href="../pages/about.html">About Geeta</a>
-        <a href="../pages/consulting.html">AI Consulting</a>
-        <a href="../pages/talks.html">Talks &amp; Workshops</a>
-        <a href="https://chat.whatsapp.com/invite/your-whatsapp-link-here" target="_blank" rel="noopener">WhatsApp Group</a>
       </div>
     </div>
     <div class="footer-bottom">
       <span>© 2026 Geeta Kakrani. All rights reserved.</span>
-      <span>GDE AI/ML · <a href="https://www.linkedin.com/in/geetakakrani/" target="_blank">LinkedIn</a></span>
+      <span>GDE AI/ML · <a href="../pages/work-with-me.html#inquiry">Book a session</a></span>
     </div>
   </div>
 </footer>
@@ -86,19 +92,19 @@ const NAV_HTML_HOME = `
   <div class="nav-inner">
     <a href="index.html" class="nav-logo" aria-label="Geeta Kakrani Home">
       <span class="nav-logo-name">Geeta Kakrani</span>
-      <span class="nav-logo-title">AI Consultant · GDE</span>
+      <span class="nav-logo-title">Speaker · Trainer · GDE AI/ML</span>
     </a>
     <div class="nav-links">
-      <a href="index.html" class="active">Home</a>
+      <a href="index.html">Home</a>
+      <a href="pages/work-with-me.html">Work With Me</a>
+      <a href="pages/talks.html">Speaking</a>
       <a href="pages/about.html">About</a>
       <a href="pages/projects.html">Projects</a>
-      <a href="pages/talks.html">Talks</a>
-      <a href="pages/consulting.html">Consulting</a>
       <a href="pages/blog.html">Blog</a>
       <a href="pages/media.html">Media</a>
     </div>
     <div class="nav-cta">
-      <a href="pages/consulting.html#contact" class="btn btn-primary btn-sm">Hire Me</a>
+      <a href="pages/work-with-me.html#inquiry" class="btn btn-primary btn-sm">Book Me</a>
     </div>
     <button class="nav-hamburger" id="navHamburger" aria-label="Toggle menu" aria-expanded="false">
       <span></span><span></span><span></span>
@@ -107,13 +113,14 @@ const NAV_HTML_HOME = `
 </nav>
 <nav class="nav-mobile" id="mobileNav">
   <a href="index.html">Home</a>
+  <a href="pages/work-with-me.html">Work With Me</a>
+  <a href="pages/talks.html">Speaking</a>
   <a href="pages/about.html">About</a>
   <a href="pages/projects.html">Projects</a>
-  <a href="pages/talks.html">Talks</a>
-  <a href="pages/consulting.html">Consulting</a>
+  <a href="pages/consulting.html">AI Advisory</a>
   <a href="pages/blog.html">Blog</a>
   <a href="pages/media.html">Media</a>
-  <a href="pages/consulting.html#contact" style="color:var(--primary-teal);font-weight:600;">Hire Me →</a>
+  <a href="pages/work-with-me.html#inquiry" style="color:var(--primary-teal);font-weight:600;">Book Me →</a>
 </nav>
 `;
 
@@ -124,35 +131,40 @@ const FOOTER_HTML_HOME = `
       <div class="footer-brand">
         <div>
           <div class="footer-logo-name">Geeta Kakrani</div>
-          <div class="footer-logo-title">AI Consultant · GDE · Speaker</div>
+          <div class="footer-logo-title">AI Keynote Speaker · Corporate AI Trainer · GDE AI/ML</div>
         </div>
-        <p>Google Developer Expert in AI/ML. Available for AI Consulting, Fractional AI Advisory, and AI Audits in Bengaluru.</p>
+        <p>Google Developer Expert in AI/ML, based in Bengaluru. Available for keynotes, corporate training, college bootcamps, weekend batches and 1:1 mentorship — in India and internationally.</p>
+        <p style="margin-top:10px;"><a href="mailto:kakranig@gmail.com" style="color:var(--primary-teal);">kakranig@gmail.com</a></p>
         <div class="footer-social">
           <a href="https://www.linkedin.com/in/geetakakrani/" target="_blank" rel="noopener" title="LinkedIn"><i class="bi bi-linkedin"></i></a>
+          <a href="https://www.youtube.com/@geetakakrani" target="_blank" rel="noopener" title="YouTube"><i class="bi bi-youtube"></i></a>
           <a href="https://github.com/geeta-gwalior" target="_blank" rel="noopener" title="GitHub"><i class="bi bi-github"></i></a>
           <a href="https://medium.com/@Geetakakrani" target="_blank" rel="noopener" title="Medium"><i class="bi bi-medium"></i></a>
-          <a href="https://twitter.com/geeta_kakrani" target="_blank" rel="noopener" title="Twitter"><i class="bi bi-twitter-x"></i></a>
-          <a href="https://www.youtube.com/@geetakakrani" target="_blank" rel="noopener" title="YouTube"><i class="bi bi-youtube"></i></a>
+          <a href="https://www.instagram.com/geeta.kakrani/" target="_blank" rel="noopener" title="Instagram"><i class="bi bi-instagram"></i></a>
         </div>
       </div>
       <div class="footer-col">
-        <h4>Resources</h4>
-        <a href="pages/projects.html">Projects &amp; Labs</a>
-        <a href="pages/tutorials.html">Tutorials &amp; Codelabs</a>
-        <a href="pages/blog.html">Blog Articles</a>
-        <a href="pages/media.html">Media &amp; Videos</a>
+        <h4>Work With Me</h4>
+        <a href="pages/work-with-me.html#keynote">Keynotes &amp; Talks</a>
+        <a href="pages/work-with-me.html#corporate">Corporate Training</a>
+        <a href="pages/work-with-me.html#college">College Bootcamps</a>
+        <a href="pages/work-with-me.html#weekend">Weekend Batches</a>
+        <a href="pages/work-with-me.html#mentorship">1:1 Mentorship</a>
+        <a href="pages/consulting.html">AI Advisory</a>
       </div>
       <div class="footer-col">
-        <h4>Platform</h4>
+        <h4>Learn</h4>
+        <a href="https://www.youtube.com/@geetakakrani" target="_blank" rel="noopener">YouTube Tutorials</a>
+        <a href="pages/tutorials.html">Tutorials &amp; Codelabs</a>
+        <a href="pages/blog.html">Blog Articles</a>
+        <a href="pages/projects.html">Projects</a>
+        <a href="pages/talks.html">Past Talks</a>
         <a href="pages/about.html">About Geeta</a>
-        <a href="pages/consulting.html">AI Consulting</a>
-        <a href="pages/talks.html">Talks &amp; Workshops</a>
-        <a href="https://chat.whatsapp.com/invite/your-whatsapp-link-here" target="_blank" rel="noopener">WhatsApp Group</a>
       </div>
     </div>
     <div class="footer-bottom">
       <span>© 2026 Geeta Kakrani. All rights reserved.</span>
-      <span>GDE AI/ML · <a href="https://www.linkedin.com/in/geetakakrani/" target="_blank">LinkedIn</a></span>
+      <span>GDE AI/ML · <a href="pages/work-with-me.html#inquiry">Book a session</a></span>
     </div>
   </div>
 </footer>
